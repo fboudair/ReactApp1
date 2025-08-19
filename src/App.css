@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.app-container {
+  background-image: url('assets/background.jpg'); 
+  
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.overlay {
+  background-color: rgba(255, 255, 255, 0.9);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.slot-btn {
+  margin-right: 10px;
+  margin-bottom: 5px;
+}
+
+.btn-admin, .btn-back, .btn-reserve {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.note {
+  margin-top: 10px;
+  color: blue;
+}
+.slot-button {
+  padding: 8px 12px;
+  margin: 0 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.2s;
+}
+
+.slot-button:hover {
+  background-color: #f0f0f0;
+}
+
+.slot-button.selected {
+  background-color: #4caf50; 
+  color: white;
+  border-color: #4caf50;
+}
+
+.slot-button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
